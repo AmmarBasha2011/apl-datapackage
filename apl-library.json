@@ -1,0 +1,20 @@
+{
+  "name": "datapackage",
+  "package": "datapackage",
+  "version": "1.0.0",
+  "title": "مكتبة datapackage للغة APL",
+  "description": "مكتبة datapackage للغة APL. كلمات عربية للغة APL تلف حزمة datapackage.",
+  "entry": "datapackage_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datapackage"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datapackage"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datapackage"
+}
